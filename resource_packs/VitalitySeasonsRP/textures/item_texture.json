@@ -1,0 +1,18 @@
+{
+    "resource_pack_name": "VitalitySeasonsRP",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "bandage": {
+            "textures": "textures/items/bandage"
+        },
+        "splint": {
+            "textures": "textures/items/splint"
+        },
+        "aloe_cream": {
+            "textures": "textures/items/aloe_cream"
+        },
+        "season_clock": {
+            "textures": "textures/items/season_clock"
+        }
+    }
+}

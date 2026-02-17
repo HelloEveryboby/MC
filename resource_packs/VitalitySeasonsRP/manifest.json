@@ -1,0 +1,18 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Vitality & Seasons: Deepening the survival experience.",
+        "name": "VitalitySeasons RP",
+        "uuid": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6f",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+            "description": "Resources",
+            "type": "resources",
+            "uuid": "c3d4e5f6-a7b8-4c9d-0e1f-2a3b4c5d6e7f",
+            "version": [1, 0, 0]
+        }
+    ]
+}
